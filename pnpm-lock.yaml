@@ -1,0 +1,24 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@mcisme/pp-util':
+        specifier: ^1.0.0
+        version: 1.0.0
+
+packages:
+
+  '@mcisme/pp-util@1.0.0':
+    resolution: {integrity: sha512-ZPZ5Supid09hQP16Ou4FOxvnMZVn7cOCDHrluJ02MLM5PmQwJKN/QmUDc378GKn9Nf5IFkMqCPxUlWQhD9dWPw==}
+    engines: {node: '>=14.0.0'}
+    hasBin: true
+
+snapshots:
+
+  '@mcisme/pp-util@1.0.0': {}
